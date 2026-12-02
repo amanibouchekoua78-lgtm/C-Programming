@@ -1,25 +1,38 @@
-# Practical Work N°3 — Arrays and Strings
-
+# TP03 – Arrays, Matrices and Strings
 ## Overview
-This practical work focuses on one-dimensional arrays in C through four exercises involving array manipulation, arithmetic operations, sorting, searching, and merging.
+This repository contains three parts of practical exercises in C programming, covering arrays, matrices, and strings.
+## Contents
 
-## Learning Objectives
-- Declare, initialize, and manipulate one-dimensional arrays.
-- Perform arithmetic operations on array elements.
-- Calculate the scalar product of two arrays.
-- Sort arrays in ascending order.
-- Implement linear search and binary search.
-- Merge two arrays into a single sorted array.
-
-## Exercises
+### Part 1 – One-Dimensional Arrays
 
 | Exercise | Description |
 |---|---|
-| 01 | Operations on Two 1D Arrays |
-| 02 | Sort an Array into a Second Array |
-| 03 | Search for the Element 3 (Three Methods) |
-| 04 | Merge and Sort Two Arrays |
+| 1 | Operations on two arrays: addition, subtraction, scalar product, division, and modulo. |
+| 2 | Sort an array into a second array. |
+| 3 | Search for an element using three methods: linear, ordered, and binary search. |
+| 4 | Merge and sort two arrays. |
 
+### Part 2 – Two-Dimensional Arrays (Matrices)
+
+| Exercise | Description |
+|---|---|
+| 1 | Matrix addition, subtraction, multiplication, and division. |
+| 2 | Calculate the main diagonal, row sums, and column sums. |
+| 3 | Sort all matrix elements in ascending order. |
+
+### Part 3 – Strings
+
+| Exercise | Description |
+|---|---|
+| 1 | Declare, initialize, and print a string. |
+| 2 | Convert a string to uppercase. |
+| 3 | Check whether a string is a palindrome. |
+
+## Learning Objectives
+- Practice one-dimensional and two-dimensional arrays.
+- Apply searching and sorting algorithms.
+- Perform basic matrix operations.
+- Understand string manipulation in C.
 ## Tools
 - Programming Language: C
 - Standard Library: `stdio.h`
@@ -27,5 +40,3 @@ This practical work focuses on one-dimensional arrays in C through four exercise
 
 ## Author
 Amani Bouchekoua
-
-*First-Year Computer Science — Algorithms*
