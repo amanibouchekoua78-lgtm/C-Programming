@@ -31,7 +31,3 @@ Sorting all elements of a two-dimensional array in ascending order using the sam
 ## Technologies Used
 - **Programming Language:** C
 - **IDE:** Dev-C++
-
----
-
-**Purpose:** Strengthen problem-solving skills and gain practical experience in manipulating two-dimensional arrays using C.
